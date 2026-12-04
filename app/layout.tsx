@@ -1,5 +1,6 @@
 import { ViewTransition } from "react";
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { Inter } from "next/font/google";
 import localFont from "next/font/local";
 import "lenis/dist/lenis.css";
@@ -110,6 +111,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <QuickReadButton />
           <ScrollProgress />
         </MotionProvider>
+        <Analytics />
       </body>
     </html>
   );
